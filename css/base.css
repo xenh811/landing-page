@@ -1,0 +1,34 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg: #000;
+    --text: #fff;
+    --card: #111;
+    --green: #00c665;
+}
+
+.light-theme {
+    --bg: #fff;
+    --text: #000;
+    --card: #eaeaea;
+}
+
+body {
+    background: var(--bg);
+    font-family: Arial, sans-serif;
+    color: var(--text);
+    transition: .4s;
+}
+
+a {
+    text-decoration: none;
+    color: var(--text);
+}
+
+img {
+    display: block;
+}

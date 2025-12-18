@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css" integrity="sha512-q6WgHqiHlKyOqslT/lgBgodhd03Wp4BEqKeW6nNtlOY4quzyG3VoQKFrieaCeSnuVseNKRGpGeDU3qPmabCANg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=BBH+Bartle&family=BBH+Bogle&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Tektur:wdth,wght@75..100,400..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/base.css" />
+    <link rel="stylesheet" href="./css/container.css" />
+    <link rel="stylesheet" href="./css/styles.css" />
+
+    <title>Portfolio</title>
+</head>
+<body>
+
+
+<input class="toggle" type="checkbox" id="theme-toggle" hidden>
+<div class="app">
+
+<header class="header">
+    <div class="container">
+        <div class="header-row">
+            <div class="logo-wrap">
+                <img src="./assets/icons/logo.png" class="logo-img" alt="">
+                <a href="#" class="logo">LOGO</a>
+            </div>
+
+            <nav class="nav">
+                <a href="#about">About</a>
+                <a href="#portfolio">Portfolio</a>
+                <a href="#contacts">Contacts</a>
+            </nav>
+
+            <label class="switch" for="theme-toggle">
+                <span class="slider"></span>
+                <span class="card-side"></span>
+            </label>
+
+        </div>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container hero-flex">
+        <div class="hero-left">
+            <h3 class="typewriter python">PYTHON DEVELOPER</h3>
+            <h1 class="hero-name">JOHN DOE</h1>
+            <p class="hero-text">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Quasi molestias, quo placeat quae dolorem sit molestiae
+                at dolorum deleniti reiciendis!
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#" class="btn green">Download CV</a>
+                <a href="#" class="btn dark">Learn More</a>
+            </div>
+        </div>
+
+        <div class="hero-right">
+            <div class="profile-wrapper">
+    <img src="./assets/img/profile.png" class="profile-img" alt="">
+
+<span class="profile-badge typewriter-small status">
+    #open_to_work 👨‍💻
+</span>
+
+
+    <span class="online-dot"></span>
+</div>
+
+        </div>
+
+    </div>
+</section>
+
+<section id="about" class="about">
+    <div class="container">
+        <h2 class="section-title">ABOUT</h2>
+
+            <div class="about-flex">
+    <img src="./assets/img/about.jpg" class="about-img" alt="">
+
+    <div class="about-content">
+        <p class="about-text">
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ipsa dolores reiciendis aspernatur odit autem, dolore temporibus et optio!
+        </p>
+
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Qui architecto, tempore aspernatur animi esse omnis dolorem corrupti quis in minima culpa...
+        </p>
+
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Qui architecto, tempore aspernatur animi esse omnis dolorem corrupti quis in minima culpa...
+        </p>
+    </div>
+</div>
+
+        <ul class="skills-list">
+            <li class="skill"><img src="./assets/icons/html.png"><span>HTML</span></li>
+            <li class="skill"><img src="./assets/icons/css.png"><span>CSS</span></li>
+            <li class="skill"><img src="./assets/icons/sass.png"><span>SASS</span></li>
+            <li class="skill"><img src="./assets/icons/python.png"><span>PYTHON</span></li>
+        </ul>
+    </div>
+</section>
+
+<section id="portfolio" class="portfolio">
+    <div class="container">
+        <h2 class="section-title">MY PORTFOLIO</h2>
+        <div class="portfolio-grid">
+
+
+
+<div class="portfolio-grid">
+
+    <div class="card">
+        <div class="card-img">
+            <img src="./assets/img/project 1.png" alt="">
+            <a href="#" class="live-btn">LIVE PAGE</a>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-img">
+            <img src="./assets/img/project 2.png" alt="">
+            <a href="#" class="live-btn">LIVE PAGE</a>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-img">
+            <img src="./assets/img/project 3.png" alt="">
+            <a href="#" class="live-btn">LIVE PAGE</a>
+        </div>
+    </div>
+
+</div>
+    </div>
+</section>
+
+<section id="contacts" class="contacts">
+    <div class="container">
+        <h2 class="section-title">CONTACTS</h2>
+
+        <div class="contact-items">
+            <p>📞 070 123 45 67</p>
+            <p>📧 john.doe@gmail.com</p>
+            <p>📍 Ukraine, Kyiv</p>
+        </div>
+
+        <div class="social">
+            <img src="./assets/icons/telegram.png">
+            <img src="./assets/icons/instagram.png">
+            <img src="./assets/icons/facebook.png">
+            <img src="./assets/icons/github.png">
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <p>© 2025 COPYRIGHT</p>
+</footer>
+
+</div>
+</body>
+</html>
